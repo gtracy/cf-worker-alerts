@@ -1,0 +1,46 @@
+{
+	"name": "cf-worker-alerts",
+	"version": "0.1.0",
+	"description": "Zero-dependency CLI for configuring Cloudflare Workers Alerting v3 notifications (SQL Monitors & Observability alerts) and querying alert history",
+	"type": "module",
+	"bin": {
+		"cf-worker-alerts": "./bin/cf-worker-alerts.mjs"
+	},
+	"main": "./src/index.mjs",
+	"types": "./types/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./types/index.d.ts",
+			"import": "./src/index.mjs"
+		}
+	},
+	"files": [
+		"bin",
+		"src",
+		"types",
+		"README.md",
+		"LICENSE"
+	],
+	"engines": {
+		"node": ">=18.18.0"
+	},
+	"scripts": {
+		"test": "node --test test/**/*.test.mjs"
+	},
+	"keywords": [
+		"cloudflare",
+		"cloudflare-workers",
+		"alerting",
+		"notifications",
+		"observability",
+		"monitoring",
+		"cli"
+	],
+	"author": "Greg Tracy",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/gtracy/cf-worker-alerts.git"
+	},
+	"homepage": "https://github.com/gtracy/cf-worker-alerts#readme"
+}
