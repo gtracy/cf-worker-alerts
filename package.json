@@ -25,7 +25,7 @@
 		"node": ">=18.18.0"
 	},
 	"scripts": {
-		"test": "node --test test/**/*.test.mjs"
+		"test": "node --test"
 	},
 	"keywords": [
 		"cloudflare",
