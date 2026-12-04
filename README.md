@@ -39,10 +39,12 @@ Or wire it into any repo's `package.json`:
 ```json
 {
   "scripts": {
-    "setup:notifications": "npx --yes github:gtracy/cf-worker-alerts"
+    "setup:notifications": "npm_config_allow_git=root npx --yes github:gtracy/cf-worker-alerts#v0.1.0"
   }
 }
 ```
+
+> **Note (npm 12+):** npm 12 disables git specifiers by default (`EALLOWGIT`); pass `--allow-git=root` (or set `npm_config_allow_git=root`, which is safely ignored on older npm versions).
 
 ### Prerequisites
 
